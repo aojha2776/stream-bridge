@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StreamBridge — 24/7 Song Live Stream & RDP</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">StreamBridge</div>
+    <nav>
+      <a href="#plans">Plans</a>
+      <a href="#book">Book</a>
+      <a href="#streamer">Streamer</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>YouTube Song Live Stream Setup</h1>
+    <p>Client aur RDP streamers ko jodne ka simple platform—bina kisi technical jhanjhat ke.</p>
+    <a href="#book" class="btn primary">Stream Book Karein</a>
+  </section>
+
+  <section id="plans" class="box-section">
+    <h2>Packages</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>3 Days Plan</h3>
+        <p class="price">₹50</p>
+        <p>Short session aur setup test ke liye.</p>
+        <button class="btn pick-plan" data-plan="3 Days Plan - ₹50">Select</button>
+      </div>
+      <div class="card">
+        <h3>7 Days Plan</h3>
+        <p class="price">₹70</p>
+        <p>Weekly live song stream ke liye.</p>
+        <button class="btn pick-plan" data-plan="7 Days Plan - ₹70">Select</button>
+      </div>
+      <div class="card">
+        <h3>30 Days Plan</h3>
+        <p class="price">₹210</p>
+        <p>Monthly continuous stream ke liye.</p>
+        <button class="btn pick-plan" data-plan="30 Days Plan - ₹210">Select</button>
+      </div>
+      <div class="card">
+        <h3>90 Days Plan</h3>
+        <p class="price">₹500</p>
+        <p>Quarterly long-term stream setup ke liye.</p>
+        <button class="btn pick-plan" data-plan="90 Days Plan - ₹500">Select</button>
+      </div>
+      <div class="card">
+        <h3>180 Days Plan</h3>
+        <p class="price">₹700</p>
+        <p>Half-yearly uninterrupted stream ke liye.</p>
+        <button class="btn pick-plan" data-plan="180 Days Plan - ₹700">Select</button>
+      </div>
+      <div class="card">
+        <h3>365 Days Plan</h3>
+        <p class="price">₹1,200</p>
+        <p>Full year 24/7 stream value pack.</p>
+        <button class="btn pick-plan" data-plan="365 Days Plan - ₹1,200">Select</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" class="box-section">
+    <h2>Client Booking Form</h2>
+    <form id="clientForm" class="form">
+      <input type="text" id="cName" placeholder="Aapka naam" required />
+      <input type="tel" id="cPhone" placeholder="WhatsApp number" required />
+      <input type="url" id="cYt" placeholder="YouTube channel link" required />
+      <input type="text" id="cPlan" value="7 Days Plan - ₹70" readonly />
+      <button type="submit" class="btn primary">Request Bhejein</button>
+      <p id="cMsg" class="msg"></p>
+    </form>
+  </section>
+
+  <section id="streamer" class="box-section">
+    <h2>Join As Streamer</h2>
+    <form id="sForm" class="form">
+      <input type="text" id="sName" placeholder="Streamer ka naam" required />
+      <input type="text" id="sContact" placeholder="WhatsApp, Telegram ya Snapchat" required />
+      <input type="text" id="sSkill" placeholder="RDP / OBS experience" required />
+      <button type="submit" class="btn">Apply Karein</button>
+      <p id="sMsg" class="msg"></p>
+    </form>
+  </section>
+
+  <section id="contact" class="box-section">
+    <h2>Direct Contact</h2>
+    <div class="contact-box">
+      <p>Booking ya streamer onboarding ke liye direct connect karein:</p>
+      <div class="contact-links">
+        <a href="https://www.instagram.com/batuk_live_official?gwpx=YWFiZ2g5NjFwMjI=" target="_blank" rel="noopener noreferrer" class="btn primary">Instagram: @batuk_live_official</a>
+        <a href="https://www.snapchat.com/add/aham_batuklive?share_id=ExebIl_tGXM&locale=en-US" target="_blank" rel="noopener noreferrer" class="btn">Snapchat: aham_batuklive</a>
+        <a href="https://t.me/Aham2345" target="_blank" rel="noopener noreferrer" class="btn">Telegram: @Aham2345</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p>Insta: @batuk_live_official | Snap: aham_batuklive | Tele: @Aham2345</p>
+    <p>Note: Hum sirf setup coordinate karte hain; audio/video copyright ki zimmedari user ki hogi.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

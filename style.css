@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 5%;
+  background: #1e293b;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand {
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+.topbar a {
+  color: #e2e8f0;
+  text-decoration: none;
+  margin-left: 12px;
+  font-size: 0.85rem;
+}
+
+.hero {
+  text-align: center;
+  padding: 55px 18px;
+  background: #111827;
+}
+
+.hero h1 {
+  font-size: 1.7rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #cbd5e1;
+  margin-bottom: 20px;
+}
+
+.box-section {
+  padding: 40px 5%;
+}
+
+.box-section h2 {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid #334155;
+}
+
+.price {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #38bdf8;
+  margin: 10px 0;
+}
+
+.form,
+.contact-box {
+  max-width: 450px;
+  margin: auto;
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border: 1px solid #334155;
+}
+
+.contact-box {
+  text-align: center;
+}
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #475569;
+  background: #0f172a;
+  color: #fff;
+}
+
+.btn {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #334155;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn.primary {
+  background: #0284c7;
+}
+
+.msg {
+  color: #4ade80;
+  font-size: 0.9rem;
+}
+
+.foot {
+  text-align: center;
+  padding: 20px;
+  background: #0b1120;
+  color: #94a3b8;
+  font-size: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
